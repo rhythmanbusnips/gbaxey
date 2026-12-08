@@ -1,0 +1,29 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+# English release notes for the GitHub Releases (the app's popup uses app/assets/novita.txt, in Italian).
+# One section per version («# number»), one item per line («- text»), same order as app/assets/novita.txt.
+
+# 1.0.4
+- Quick climate: the buttons light up blue when cooling and orange when heating.
+- Full-screen Car tab: the car stays still on the 8 home positions (a tap moves to the next one); a long press on the car opens Settings > Car.
+- Settings > Car: choose Enhanced cars (72 views) or Classic cars (8 views).
+- Home bar: a single icon for each pair of airflow outlets (windscreen + face, windscreen + feet, face + feet).
+- Your MG4: redone Pebble Black and Hunter Green at 72 views (downloaded again automatically).
+
+# 1.0.3
+- Climate: in the quick panel the fan is set with a swipe on the bar; in AUTO the key shows the three airflow ticks.
+- "Report a problem": more reliable sending.
+- 2D cars and manual: car packs and the user manual are downloaded from the public repository, without a token.
+- Rivela Notifiche: the phone APK is in the repository (releases/telefono).
+
+# 1.0.2
+- Wallpapers: new default Carbon wallpaper (day and night) with a diagonal weave; guide to custom wallpapers.
+- Home: the car remembers the chosen view; widget swap; status banner on the Car card keys; weather also updates while driving.
+- Navigation: card with MG4Link directions, new no-route icon and a "Home" line with distance and battery on arrival.
+- Climate: quick panel with airflow icons.
+- Energy: total cost of charges, Daze wallbox history, remote climate with the cable plugged in.
+- Radio: automatic recovery of a silent radio, more patient Wi-Fi search.
+- Phone: with MG4Link the car's Android Auto banner stays hidden.
+- System: "Your data" row with the folder path; anonymous "Report a problem" (off by default).
+
+# 1.0.0
+- First public release of Rivela MG4 Launcher.
